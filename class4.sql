@@ -5,7 +5,7 @@ CREATE DATABASE school;
 -- 어떤 데이터 베이스를 사용 하겠다 
 use school;
 
--- 테이블 
+-- 테이블
 
 -- 1. 학생 테이블
 CREATE TABLE student(
